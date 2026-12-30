@@ -497,7 +497,11 @@
     dialog{border:0;border-radius:24px;width:min(90vw,600px);max-height:85dvh;padding:clamp(22px,4vw,44px);color:#191919}
     dialog::backdrop{background:#1119}dialog h2{font-size:32px;margin:12px 0}dialog button{float:right}
     @media(max-width:760px){.feature,#android,#apoio{grid-template-columns:1fr;gap:0}.feature{padding:24px;border-radius:24px}.feature picture{grid-row:1;width:65%;margin:auto}.feature h2,#apoio h2{font-size:32px}.feature p{font-size:16px}.copy .flex{flex-wrap:wrap}.bike{right:-22%;width:78%}footer{gap:10px}.feature .btn{width:100%;justify-content:center}}
-    @media(max-width:370px){.feature .btn{font-size:12px;padding:0 6px;white-space:normal;text-align:center}.feature h2{font-size:28px}.feature div{min-width:0}.copy .btn{width:100%;justify-content:center}}html{overflow-x:clip}</style>
+    @media(max-width:370px){.feature .btn{font-size:12px;padding:0 6px;white-space:normal;text-align:center}.feature h2{font-size:28px}.feature div{min-width:0}.copy .btn{width:100%;justify-content:center}}html{overflow-x:clip}
+    /* Fundo Android de ponta a ponta; conteúdo mantém o alinhamento original. */
+    #android{width:100%;border-radius:0;padding-inline:calc(max(6%, (100% - 1250px) / 2) + 6%)}
+    @media(max-width:760px){#android{padding-inline:calc(6% + 24px)}}
+</style>
   <svg style="position: absolute; width: 0; height: 0">
     <defs>
       <symbol id="pin" viewBox="0 0 24 24">
