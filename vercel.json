@@ -1,25 +1,27 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "rewrites": [
+  "redirects": [
     {
       "source": "/",
       "has": [
         {
           "type": "host",
-          "value": "www.gasmais.online"
+          "value": "www\\.gasmais\\.online"
         }
       ],
-      "destination": "/volk/index.html"
+      "destination": "/volk/index.html",
+      "permanent": false
     },
     {
       "source": "/",
       "has": [
         {
           "type": "host",
-          "value": "gasmais.online"
+          "value": "gasmais\\.online"
         }
       ],
-      "destination": "/volk/index.html"
+      "destination": "/volk/index.html",
+      "permanent": false
     }
   ]
 }
