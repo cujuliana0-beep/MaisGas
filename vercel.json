@@ -1,0 +1,25 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.gasmais.online"
+        }
+      ],
+      "destination": "/volk/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "gasmais.online"
+        }
+      ],
+      "destination": "/volk/index.html"
+    }
+  ]
+}
